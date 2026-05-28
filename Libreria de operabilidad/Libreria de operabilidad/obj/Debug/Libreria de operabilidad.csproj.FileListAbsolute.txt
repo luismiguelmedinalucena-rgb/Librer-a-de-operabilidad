@@ -1,0 +1,6 @@
+D:\Tareas\Libreria de operabilidad\Libreria de operabilidad\bin\Debug\Libreria de operabilidad.dll
+D:\Tareas\Libreria de operabilidad\Libreria de operabilidad\bin\Debug\Libreria de operabilidad.pdb
+D:\Tareas\Libreria de operabilidad\Libreria de operabilidad\obj\Debug\Libreria de operabilidad.csproj.AssemblyReference.cache
+D:\Tareas\Libreria de operabilidad\Libreria de operabilidad\obj\Debug\Libreria de operabilidad.csproj.CoreCompileInputs.cache
+D:\Tareas\Libreria de operabilidad\Libreria de operabilidad\obj\Debug\Libreria de operabilidad.dll
+D:\Tareas\Libreria de operabilidad\Libreria de operabilidad\obj\Debug\Libreria de operabilidad.pdb
